@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #1e2020;
+      padding: 0 20px;
+    }
+
+    header {
+      background: #695e5e;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #5a4545;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #333;
+    }
+
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+    }
+
+    form label {
+      margin-bottom: 10px;
+    }
+
+    form input,
+    form textarea {
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+    }
+
+    form button {
+      margin-top: 10px;
+      padding: 10px;
+      background: #333;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+    }
+
+    a.download-cv {
+      display: inline-block;
+      margin-top: 10px;
+      background: #333;
+      color: #fff;
+      padding: 10px 15px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    a.download-cv:hover {
+      background: #555;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav a {
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Eric Wanjogu</h1>
+    <p>Web Developer | Tech Aspirant | Problem Solver</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Programming</a>
+    <a href="#education">Education</a>
+    <a href="#interests">Interests</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I'm Eric Wanjogu, a web developer with a passion for creating functional digital experiences.
+      I'm enthusiatic about learning and the desire to use technology to make a positive impact to the society.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Programming Languages</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS</li>
+      <li>Python</li>
+      <li>C++</li>
+      <li>SQL</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>Bachelor in Business Information Technology</strong> - Mount Kenya University, Graduated 2017
+    <br>
+    <strong> Diploma in Business Information Technology</strong> - Mount Kenya University, Graduated 2013
+</p>
+    <a href="Resume.pdf" class="download-cv" download>Download My CV</a>
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <p>
+      I'm passionate about frontend development, UI/UX design, and building accessible web apps.
+      I'm also fascinated by emerging technologies like artificial intelligence and cloud computing.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong>Portfolio Website</strong> - Portfolio site built with HTML and CSS.
+        <a href="https://github.com/ericwanjogu/portfolio" target="_blank">View on GitHub</a>
+      </li>
+      <li>
+        <strong>House Hunter</strong> - A House hunting app using JavaScript.
+        <a href="https://github.com/ericwanjogu/plpacademy" target="_blank">View on GitHub</a>
+      </li>
+      <li>
+        <strong>Record Keeper</strong> - A Record keeping app using Python and SQL.
+        <a href="https://github.com/ericwanjogu/recordkeeping-app" target="_blank">View on GitHub</a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="https://formspree.io/f/yourFormID" method="POST">
+      <label>Name:
+        <input type="text" name="name" required />
+      </label>
+      <label>Email:
+        <input type="email" name="email" required />
+      </label>
+      <label>Message:
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Eric Wanjogu. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
